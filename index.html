@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K Vishnu Priya — Portfolio</title>
+<meta name="description" content="K Vishnu Priya — Embedded Systems &amp; AI Enthusiast. ECE student, projects, skills and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="trace" aria-hidden="true"></div>
+
+<header class="nav-wrap">
+  <nav class="nav">
+    <a href="#top" class="nav__mark">KVP</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#skills" data-nav>Skills</a></li>
+      <li><a href="#projects" data-nav>Projects</a></li>
+      <li><a href="#experience" data-nav>Experience</a></li>
+      <li><a href="#profiles" data-nav>Profiles</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero section" id="hero">
+    <div class="hero__text reveal">
+      <p class="eyebrow">01 — Introduction</p>
+      <h1 class="hero__name">K Vishnu Priya</h1>
+      <p class="hero__tagline">Embedded Systems &amp; AI Enthusiast</p>
+      <p class="hero__bio">Electronics and Communication Engineering student passionate about software development, embedded systems, and AI. I enjoy solving algorithmic problems, building practical projects, and continuously learning modern technologies — with the goal of creating solutions that bridge hardware and software.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="assets/K_Vishnu_Priya_Resume.pdf" download>Download Resume</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+      <ul class="hero__social" aria-label="Social and code links">
+        <li><a href="https://github.com/vishnupriya2060" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/vishnu-priya-k-590831353" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:krvishnupriya07@gmail.com">Email</a></li>
+      </ul>
+    </div>
+    <div class="hero__figure reveal">
+      <div class="frame">
+        <img src="assets/profile.jpg" alt="Portrait of K Vishnu Priya" width="480" height="480">
+      </div>
+      <p class="hero__location">Kalpakkam, Tamil Nadu</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="eyebrow">02 — About</p>
+    <div class="about__grid">
+      <h2 class="section__title reveal">Bridging hardware logic <br> and software craft.</h2>
+      <div class="about__body reveal">
+        <p>I'm an ECE undergraduate at St. Joseph's College of Engineering, Chennai, building a foundation across embedded systems, IoT, and full-stack development. My recent work spans hardware simulation, signal timing logic, and applied AI — with a steady focus on writing clean, dependable code.</p>
+        <dl class="about__facts">
+          <div>
+            <dt>Education</dt>
+            <dd>B.E. Electronics &amp; Communication Engineering, St. Joseph's College of Engineering, Chennai — Expected 2029, CGPA 9.58/10</dd>
+          </div>
+          <div>
+            <dt>Focus areas</dt>
+            <dd>Software Development · Embedded Systems &amp; IoT · Artificial Intelligence</dd>
+          </div>
+          <div>
+            <dt>Based in</dt>
+            <dd>Kalpakkam, Tamil Nadu, India</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <p class="eyebrow">03 — Skills</p>
+    <h2 class="section__title reveal">What I work with</h2>
+    <div class="skills__grid">
+      <div class="skill-group reveal">
+        <h3>Languages</h3>
+        <ul class="tag-list">
+          <li>C++</li><li>Python</li><li>C</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Web</h3>
+        <ul class="tag-list">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>SQL Basics</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Core &amp; Tools</h3>
+        <ul class="tag-list">
+          <li>Embedded Systems</li><li>IoT</li><li>Digital Electronics</li><li>Circuit Theory</li><li>Arduino</li><li>Arduino IDE</li><li>Wokwi Simulator</li><li>Git</li><li>STL</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Working style</h3>
+        <ul class="tag-list">
+          <li>Problem Solving</li><li>Teamwork</li><li>Communication</li><li>Adaptability</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="eyebrow">04 — Projects</p>
+    <h2 class="section__title reveal">Selected work</h2>
+    <div class="projects">
+
+      <article class="project-card reveal">
+        <div class="project-card__head">
+          <h3>4-Way Intelligent Traffic Control System <span>with Countdown Timer</span></h3>
+        </div>
+        <p>A smart traffic signal system that automates vehicle flow using timed signal control with real-time countdown displays — reducing congestion and improving signal visibility.</p>
+        <ul class="tag-list tag-list--mono">
+          <li>Arduino Uno</li><li>TM1637 Displays</li><li>74HC595 Shift Register</li><li>LEDs</li><li>Wokwi Simulator</li><li>Embedded C</li>
+        </ul>
+        <div class="project-card__links">
+          <a href="https://github.com/vishnupriya2060/Four-Way-Intelligent-Traffic-Control-System" target="_blank" rel="noopener">GitHub Repository ↗</a>
+          <a href="https://wokwi.com/projects/466921849589345281" target="_blank" rel="noopener">Live Simulation ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-card__head">
+          <h3>Smart Student Management System</h3>
+        </div>
+        <p>A console-based application to manage student records — adding, updating, searching, displaying, and deleting entries, with file handling for persistent storage across runs.</p>
+        <ul class="tag-list tag-list--mono">
+          <li>C++</li><li>OOP</li><li>File Handling</li><li>STL</li><li>VS Code</li>
+        </ul>
+        <div class="project-card__links">
+          <a href="https://github.com/vishnupriya2060/Smart-Student-Management-System" target="_blank" rel="noopener">GitHub Repository ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE + EDUCATION -->
+  <section class="section" id="experience">
+    <p class="eyebrow">05 — Experience &amp; Education</p>
+    <h2 class="section__title reveal">Timeline</h2>
+    <ol class="timeline">
+      <li class="timeline__item reveal">
+        <div class="timeline__meta">June 2026</div>
+        <div class="timeline__body">
+          <h3>IoT &amp; Embedded Systems Intern</h3>
+          <p class="timeline__org">Novus Solutions</p>
+          <p>Developed a 4-way traffic control system using Arduino and C++; worked on embedded programming, traffic signal timing logic, and hardware simulation.</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal">
+        <div class="timeline__meta">2025 – Expected 2029</div>
+        <div class="timeline__body">
+          <h3>B.E. Electronics &amp; Communication Engineering</h3>
+          <p class="timeline__org">St. Joseph's College of Engineering, Chennai</p>
+          <p>CGPA: 9.58 / 10</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal">
+        <div class="timeline__meta">2024</div>
+        <div class="timeline__body">
+          <h3>CBSE Class XII — 91.6%</h3>
+          <p class="timeline__org">Kendriya Vidyalaya No.1, Kalpakkam</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal">
+        <div class="timeline__meta">2022</div>
+        <div class="timeline__body">
+          <h3>CBSE Class X — 85.4%</h3>
+          <p class="timeline__org">Kendriya Vidyalaya No.1, Kalpakkam</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="certs reveal">
+      <h3>Certifications &amp; Achievements</h3>
+      <ul>
+        <li>Python for Data Science</li>
+        <li>Introduction to Generative AI — AWS</li>
+        <li>HTML — Infosys Springboard</li>
+        <li>Hardware and Upgrade Support — Cisco Networking Academy</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CODING PROFILES -->
+  <section class="section" id="profiles">
+    <p class="eyebrow">06 — Coding Profiles</p>
+    <h2 class="section__title reveal">Find me on</h2>
+    <div class="profiles__grid">
+      <a class="profile-card reveal" href="https://github.com/vishnupriya2060" target="_blank" rel="noopener">
+        <span class="profile-card__name">GitHub</span>
+        <span class="profile-card__handle">vishnupriya2060</span>
+      </a>
+      <a class="profile-card reveal" href="https://leetcode.com/u/K_VISHNU_PRIYA/" target="_blank" rel="noopener">
+        <span class="profile-card__name">LeetCode</span>
+        <span class="profile-card__handle">K_VISHNU_PRIYA</span>
+      </a>
+      <a class="profile-card reveal" href="https://codeforces.com/profile/vishnupriya2060" target="_blank" rel="noopener">
+        <span class="profile-card__name">Codeforces</span>
+        <span class="profile-card__handle">vishnupriya2060</span>
+      </a>
+      <a class="profile-card reveal" href="https://atcoder.jp/users/vishnupriya2060" target="_blank" rel="noopener">
+        <span class="profile-card__name">AtCoder</span>
+        <span class="profile-card__handle">vishnupriya2060</span>
+      </a>
+      <a class="profile-card reveal" href="https://www.codechef.com/users/spry_sock_44" target="_blank" rel="noopener">
+        <span class="profile-card__name">CodeChef</span>
+        <span class="profile-card__handle">spry_sock_44</span>
+      </a>
+      <a class="profile-card reveal" href="https://www.linkedin.com/in/vishnu-priya-k-590831353" target="_blank" rel="noopener">
+        <span class="profile-card__name">LinkedIn</span>
+        <span class="profile-card__handle">vishnu-priya-k</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--contact" id="contact">
+    <p class="eyebrow">07 — Contact</p>
+    <h2 class="section__title reveal">Let's talk</h2>
+    <div class="contact__grid reveal">
+      <p class="contact__lede">Open to internship and entry-level opportunities in software, AI, and embedded systems. Feel free to reach out.</p>
+      <div class="contact__details">
+        <a href="mailto:krvishnupriya07@gmail.com">krvishnupriya07@gmail.com</a>
+        <a href="tel:+918778209607">+91 87782 09607</a>
+        <span>Kalpakkam, Tamil Nadu, India</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> K Vishnu Priya. Built with HTML, CSS &amp; JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
